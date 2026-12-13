@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Hi Token logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d5cff"/>
+      <stop offset="1" stop-color="#2bb3a3"/>
+    </linearGradient>
+  </defs>
+  <!-- H: two pillars + crossbar -->
+  <rect x="16" y="18" width="11" height="60" rx="5.5" fill="url(#g)"/>
+  <rect x="69" y="18" width="11" height="60" rx="5.5" fill="url(#g)"/>
+  <rect x="16" y="42.5" width="64" height="11" rx="5.5" fill="url(#g)" opacity="0.55"/>
+  <!-- orbit ring around the orb -->
+  <ellipse cx="48" cy="48" rx="21" ry="8.5" fill="none" stroke="#2bb3a3" stroke-width="3"
+           stroke-linecap="round" stroke-dasharray="42 14" transform="rotate(-24 48 48)"/>
+  <!-- orb -->
+  <circle cx="48" cy="48" r="12" fill="#ffffff"/>
+  <circle cx="48" cy="48" r="9.5" fill="url(#g)"/>
+  <circle cx="44.5" cy="44.5" r="3" fill="#ffffff" opacity="0.85"/>
+  <!-- star dot -->
+  <circle cx="82" cy="14" r="3.2" fill="#2bb3a3"/>
+</svg>
